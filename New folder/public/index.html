@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>فایل‌کا - ذخیره‌سازی امن فایل</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>فایل‌کا</h1>
+      <p>پلتفرم ذخیره‌سازی و به اشتراک‌گذاری فایل</p>
+    </header>
+
+    <div class="main-content">
+      <div class="card">
+        <h2>آپلود فایل</h2>
+        <div class="upload-area" id="uploadArea">
+          <p>فایل خود را اینجا بکشید یا کلیک کنید</p>
+          <input type="file" id="fileInput" multiple style="display: none;">
+        </div>
+        <button onclick="simulateUpload()">آپلود</button>
+        <p id="uploadStatus" class="status"></p>
+      </div>
+
+      <div class="card">
+        <h2>دانلود فایل</h2>
+        <div class="download-section">
+          <input type="text" id="filename" placeholder="نام فایل را وارد کنید...">
+          <button onclick="simulateDownload()">دانلود فایل</button>
+        </div>
+        <p id="downloadStatus" class="status"></p>
+      </div>
+    </div>
+
+    <footer>
+      <p>سرویس ذخیره‌سازی فایل با سرعت بالا و امنیت مناسب</p>
+      <small>تمام حقوق محفوظ است © ۱۴۰۵</small>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
